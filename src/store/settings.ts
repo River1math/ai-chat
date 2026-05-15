@@ -13,10 +13,10 @@ export const useSettingsStore = create<SettingsState>()(
   persist(
     (set) => ({
       apiKey: "",
-      model: "gemini-2.0-flash",
+      model: "deepseek-v4-flash",
       setApiKey: (v) => set({ apiKey: v }),
       setModel: (v) => set({ model: v }),
-      clear: () => set({ apiKey: "", model: "gemini-2.0-flash" }),
+      clear: () => set({ apiKey: "", model: "deepseek-v4-flash" }),
     }),
     { name: "ai-chat-local:settings" }
   )

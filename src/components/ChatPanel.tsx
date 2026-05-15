@@ -21,6 +21,14 @@ export default function ChatPanel() {
     [isSending, text]
   );
 
+  function handleKeyDown(e: React.KeyboardEvent<HTMLTextAreaElement>) {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();  //阻止textarea的默认换行行为
+      if (!canSend) return; //复用之前的发送条件判断
+      void handleSend();
+    }
+  };
+
   async function handleSend() {
     const trimmed = text.trim();
     if (!trimmed || isSending) return;
@@ -102,6 +110,7 @@ export default function ChatPanel() {
             className="flex-1 min-h-[44px] max-h-40 resize-none rounded-xl border px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-gray-200"
             placeholder="Type your message..."
             value={text}
+            onKeyDown={handleKeyDown}
             onChange={(e) => setText(e.target.value)}
             disabled={isSending}
           />
@@ -109,7 +118,7 @@ export default function ChatPanel() {
           <button
             type="submit"
             disabled={!canSend}
-            className="h-[44px] rounded-xl border px-4 text-sm hover:bg-gray-50 active:bg-gray-100 disabled:opacity-50"
+            className="h-[44px] rounded-xl border px-4 text-sm bg-orange-200"
           >
             {isSending ? "Sending..." : "Send"}
           </button>

@@ -1,5 +1,5 @@
-import { mockProvider } from "./mockProvider";
-// import { geminiProvider } from "./geminiProvider";
+//import { mockProvider } from "./mockProvider";
+import { deepseekProvider } from "./deepseekProvider";
 
-export const chatProvider = mockProvider;
-// export const chatProvider = geminiProvider;
+//export const chatProvider = mockProvider;
+export const chatProvider = deepseekProvider;

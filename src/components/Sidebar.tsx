@@ -1,6 +1,6 @@
 export default function Sidebar({ onOpenSettings }: { onOpenSettings: () => void }) {
   return (
-    <aside className="w-72 border-r bg-yellow-300 flex flex-col">
+    <aside className="w-72 border-r #3e81de flex flex-col">
       {/* Top */}
       <div className="p-4 border-b flex items-start justify-between gap-3">
         <div className="text-sm text-gray-500">AI Chat</div>

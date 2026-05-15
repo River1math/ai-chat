@@ -41,7 +41,7 @@ export default function SettingsDrawer({
 
         <div className="p-4 space-y-5">
           <div>
-            <label className="block text-sm font-medium mb-1">OpenAI API Key</label>
+            <label className="block text-sm font-medium mb-1">DeepSeek API Key</label>
             <input
               className="w-full rounded-lg border px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-gray-200"
               placeholder="sk-..."
@@ -49,7 +49,7 @@ export default function SettingsDrawer({
               onChange={(e) => setApiKey(e.target.value)}
             />
             <p className="mt-2 text-xs text-gray-500">
-              Tip: 本项目仅用于本地学习；公开部署时不要把 Key 放前端。:contentReference[oaicite:2][index=2]
+              Tip: 项目公开部署时为了安全不把 Key 放前端。:contentReference[oaicite:2][index=2] 
             </p>
           </div>
 
@@ -61,7 +61,7 @@ export default function SettingsDrawer({
               onChange={(e) => setModel(e.target.value)}
             />
             <p className="mt-2 text-xs text-gray-500">
-              例如：gpt-5-mini / gpt-5 / gpt-5.2（以官方 models 列表为准）。:contentReference[oaicite:3][index=3]
+              e.g：deepseek-chat / deepseek-coder（以官方 models 列表为准）。:contentReference[oaicite:3][index=3]
             </p>
           </div>
 
